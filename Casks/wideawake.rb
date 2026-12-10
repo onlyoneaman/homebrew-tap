@@ -4,7 +4,7 @@ cask "wideawake" do
 
   url "https://github.com/onlyoneaman/wideawake/releases/download/v#{version}/WideAwake-#{version}.dmg"
   name "Wide Awake"
-  desc "Keep the Mac awake from the menu bar or the command line"
+  desc "Menu bar and command-line tool to prevent sleep"
   homepage "https://builders.tinkererslabs.com/wideawake/"
 
   livecheck do
@@ -12,7 +12,7 @@ cask "wideawake" do
     strategy :github_latest
   end
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Wide Awake.app"
   binary "#{appdir}/Wide Awake.app/Contents/Helpers/wideawake"
