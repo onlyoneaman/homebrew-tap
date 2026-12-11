@@ -1,6 +1,6 @@
 cask "wideawake" do
-  version "1.0.2"
-  sha256 "355da30b6b28646beeabbb0932d79688cc0907a324213781d5aa8f6054c88fe0"
+  version "1.1.0"
+  sha256 "c7caa49523bca1d7f088039fbaa9438499cf8ad33839f93885ca41c5fe80328c"
 
   url "https://github.com/onlyoneaman/wideawake/releases/download/v#{version}/WideAwake-#{version}.dmg"
   name "Wide Awake"
