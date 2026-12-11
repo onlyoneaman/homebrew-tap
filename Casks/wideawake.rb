@@ -1,6 +1,6 @@
 cask "wideawake" do
-  version "1.1.0"
-  sha256 "c7caa49523bca1d7f088039fbaa9438499cf8ad33839f93885ca41c5fe80328c"
+  version "1.2.0"
+  sha256 "75a25b2491b169d971e53508fddefcc5ba3a3df019eda71dc880162e7c56b1da"
 
   url "https://github.com/onlyoneaman/wideawake/releases/download/v#{version}/WideAwake-#{version}.dmg"
   name "Wide Awake"
@@ -20,8 +20,10 @@ cask "wideawake" do
   uninstall quit: "ai.amankumar.wideawake"
 
   zap trash: [
+    "~/Library/Caches/ai.amankumar.wideawake",
     "~/Library/Containers/ai.amankumar.wideawake",
     "~/Library/Group Containers/2NFSJ4RCQB.ai.amankumar.wideawake",
+    "~/Library/HTTPStorages/ai.amankumar.wideawake",
     "~/Library/Preferences/ai.amankumar.wideawake.plist",
   ]
 end
